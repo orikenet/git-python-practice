@@ -2,7 +2,7 @@ import datetime
 
 now = datetime.datetime.now()
 
-def greet(now):
+def greet(conflict):
 
     return f"Hello, {conflict}!"
 

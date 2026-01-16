@@ -1,4 +1,4 @@
-def greet(name):
+def greet(another-conflict):
     return f"Hello, {name}!"
 
 
